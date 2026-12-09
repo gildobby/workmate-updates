@@ -1,10 +1,9 @@
 {
- "version": "1.1.0",
+ "version": "1.1.1",
  "notes": [
-  "하위 할 일의 동그라미를 누르면 진행 중, 완료로 바뀌어요",
-  "하위를 모두 끝내면 윗일도 저절로 완료돼요"
+  "할 일 앞의 동그라미를 누르면 시작 전, 진행 중, 완료 순서로 바뀌어요"
  ],
- "sha256": "1985a98491e13f958acc9d7106d970ab035c55f016db2bb135e87fc6a65dd7e3",
- "size": 2799672,
- "signature": "v7LBvzmQOW0ZOLJQyaNav6/Z7v9NhF78AGXwCYlMvnGrT4SE5V2H/0X96n8ymGuEUjx+YHZeDuBcg+xDowKkAA=="
+ "sha256": "7a551aaebbdfd81594d6249f4189d448729205b32ea5eed2afeb47c224746c04",
+ "size": 2799729,
+ "signature": "kXT7bgeXnfwSaLanz/rKdW5vCl5ZaI1gXVkrUvjxzO6lNT+xk3qa+mmvB/xPCLU4lduP0GKTo3dMndqgExxTDQ=="
 }
