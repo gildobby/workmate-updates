@@ -1,9 +1,9 @@
 {
- "version": "1.1.1",
+ "version": "1.1.2",
  "notes": [
-  "할 일 앞의 동그라미를 누르면 시작 전, 진행 중, 완료 순서로 바뀌어요"
+  "위젯을 응용 프로그램 폴더로 바로 옮길 수 있어요"
  ],
- "sha256": "7a551aaebbdfd81594d6249f4189d448729205b32ea5eed2afeb47c224746c04",
- "size": 2799729,
- "signature": "kXT7bgeXnfwSaLanz/rKdW5vCl5ZaI1gXVkrUvjxzO6lNT+xk3qa+mmvB/xPCLU4lduP0GKTo3dMndqgExxTDQ=="
+ "sha256": "653c4f341103fe2d97427f291d6be984855faae08df486d92565520112a5b737",
+ "size": 2800793,
+ "signature": "yoFmlr3j52lc73NhIblLK6Hi9g2w/8L0h1mU6TtK4Ow1Y+h3XdRWs8pdJPzazVg55GhM/FLy2n41G2e4R+75CA=="
 }
