@@ -1,9 +1,10 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "notes": [
-  "첫 버전"
+  "하위 할 일의 동그라미를 누르면 진행 중, 완료로 바뀌어요",
+  "하위를 모두 끝내면 윗일도 저절로 완료돼요"
  ],
- "sha256": "01f9fd601f67ac907ddbadc68ec2402b173de59913f8c3d99f8282e144b2bd13",
- "size": 2799230,
- "signature": "R2F+/DKMW1BQaIgbYVVEZxi1Y24yIa0xur3T66rfrrKOrOhLwV+ZFbHBRyZwIMnk1fTvaopEgbq3zqsHQ4JSAw=="
+ "sha256": "1985a98491e13f958acc9d7106d970ab035c55f016db2bb135e87fc6a65dd7e3",
+ "size": 2799672,
+ "signature": "v7LBvzmQOW0ZOLJQyaNav6/Z7v9NhF78AGXwCYlMvnGrT4SE5V2H/0X96n8ymGuEUjx+YHZeDuBcg+xDowKkAA=="
 }
