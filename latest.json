@@ -1,12 +1,9 @@
 {
- "version": "1.2.1",
+ "version": "1.2.2",
  "notes": [
-  "참고를 '설명'으로 이름을 바꿨어요",
-  "⋯ 메뉴에 아이콘을 붙이고, 지우기는 빨간색으로 구분했어요",
-  "설명 창이 열릴 때 깜빡이던 문제를 고쳤어요",
-  "스크롤 막대는 마우스를 올릴 때만 얇게 보여요"
+  "달력 아래 목록의 스크롤 막대 위치를 할 일 목록과 맞췄어요"
  ],
- "sha256": "d9384fb75e597cdccd431e157382a0c9af872b3317ba386897a6d53e7afcfc15",
- "size": 2581448,
- "signature": "jZK0sH3YNHgOw9lq1DsQ4wHcVO7WSTo2njwcPrlHHjTylYQ8xoqQR+5PGleQX+4CcRuzXLA6zsdX3FkYkhGyAQ=="
+ "sha256": "73820a91be14c5216955ce9b36811273d97cffbc2f9eb18e44e2d1fdecea286c",
+ "size": 2581312,
+ "signature": "iIYWANy1WH/l5IdGTEVn28iOFhWCBDKMT3+ntJlGD1hqo8AiNgTQtjBYcUUJT9sFqBO7ZG6SjR/eJ2yUdf4xCw=="
 }
