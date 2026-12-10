@@ -1,10 +1,14 @@
 {
- "version": "1.1.4",
+ "version": "1.2.0",
  "notes": [
-  "할 일을 고칠 때 글이 버튼에 가려지거나 잘리지 않아요",
-  "캐릭터가 하는 말을 길게 적어도 다 보여요"
+  "프로젝트 문서(내 탭)의 할 일도 같이 보고 고칠 수 있어요",
+  "할 일 아래 참고를 옆 창에서 크게 보고 적을 수 있어요",
+  "못 끝낸 일을 정한 시각에 오늘로 옮겨줘요",
+  "⋯ 메뉴와 설정 화면을 깔끔하게 정리했어요",
+  "기본 캐릭터도 지울 수 있고, 고양이는 빠졌어요",
+  "맥 켤 때 위젯이 저절로 켜져요"
  ],
- "sha256": "1062476676a0c10e5b02dd5698ab670a0f6444a5b1dc5fe91b03ff68dc786220",
- "size": 2803833,
- "signature": "5qdPdGuXcMfmQhoHMLg1Wb5ftu4eMAGzZGAl3/4NinRw+zy41AiwM/rsjfxX970B/VNAE2tOGcQQZc6wW2BUBQ=="
+ "sha256": "1dd7c01ccd244a84cf4def970be96ca6bd3b93d70caa0c1a3f3786c378bcc000",
+ "size": 2580495,
+ "signature": "Xs0hlxRmPvnYROaV5Fn28HcKgS2qem/u5EQzmT4Dnz7SVefiXy64tIlnZs/9nMN22YtDstAJfqu8rohdO2rjAA=="
 }
