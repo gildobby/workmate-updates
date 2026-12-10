@@ -1,14 +1,12 @@
 {
- "version": "1.2.0",
+ "version": "1.2.1",
  "notes": [
-  "프로젝트 문서(내 탭)의 할 일도 같이 보고 고칠 수 있어요",
-  "할 일 아래 참고를 옆 창에서 크게 보고 적을 수 있어요",
-  "못 끝낸 일을 정한 시각에 오늘로 옮겨줘요",
-  "⋯ 메뉴와 설정 화면을 깔끔하게 정리했어요",
-  "기본 캐릭터도 지울 수 있고, 고양이는 빠졌어요",
-  "맥 켤 때 위젯이 저절로 켜져요"
+  "참고를 '설명'으로 이름을 바꿨어요",
+  "⋯ 메뉴에 아이콘을 붙이고, 지우기는 빨간색으로 구분했어요",
+  "설명 창이 열릴 때 깜빡이던 문제를 고쳤어요",
+  "스크롤 막대는 마우스를 올릴 때만 얇게 보여요"
  ],
- "sha256": "1dd7c01ccd244a84cf4def970be96ca6bd3b93d70caa0c1a3f3786c378bcc000",
- "size": 2580495,
- "signature": "Xs0hlxRmPvnYROaV5Fn28HcKgS2qem/u5EQzmT4Dnz7SVefiXy64tIlnZs/9nMN22YtDstAJfqu8rohdO2rjAA=="
+ "sha256": "d9384fb75e597cdccd431e157382a0c9af872b3317ba386897a6d53e7afcfc15",
+ "size": 2581448,
+ "signature": "jZK0sH3YNHgOw9lq1DsQ4wHcVO7WSTo2njwcPrlHHjTylYQ8xoqQR+5PGleQX+4CcRuzXLA6zsdX3FkYkhGyAQ=="
 }
