@@ -1,12 +1,9 @@
 {
- "version": "1.2.3",
+ "version": "1.2.4",
  "notes": [
-  "할 일 목록이 진행 중 → 시작 전 → 완료 순서로 정리돼요",
-  "적을 곳 메뉴에서 문서를 먼저 고르고, 프로젝트 문서도 제목을 골라 그 아래에 적을 수 있어요",
-  "프로젝트 문서에도 위젯에서 새 제목을 만들 수 있어요",
-  "점(•) 목록에서는 하위 할 일에도 위젯에서 첫 설명을 달 수 있어요"
+  "적을 곳 메뉴 맨 아래 '+ 새 제목'의 위아래 간격을 맞췄어요"
  ],
- "sha256": "243da07f8505761f3c48a9dbfad37e21472de1e7d559f46a39fa4cb703958a8e",
- "size": 2584053,
- "signature": "LxJ8bKstiYywpldSAHXM0vNZ/GrmvoAC2qwsMyirZnCOBT/GM9lqTbBy3zXFxrpbagBqy5IG1MbUjeUyUjqYBg=="
+ "sha256": "76d6f47e652466b0e93be4d096b882479e629d08b2edfcc40caa122e584a0112",
+ "size": 2583983,
+ "signature": "XC9O0HFomDxhysee0UF0YRKHtHBQiy5Y8vVx45MiQ8qPEB123GvyA49Fs1sIyfTKWnXzEtXPeErGVcN6RHA2Cg=="
 }
