@@ -1,9 +1,15 @@
 {
- "version": "1.2.4",
+ "version": "1.2.5",
  "notes": [
-  "적을 곳 메뉴 맨 아래 '+ 새 제목'의 위아래 간격을 맞췄어요"
+  "닥스에서 칩 없이 적은 줄도 할 일로 가져와요. 맨 앞 줄에 칩 없이 적으면 제목으로 봐요(점을 붙여도 돼요)",
+  "하위의 하위까지 3단계로 보여주고, 하위를 끝내면 맨 위 할 일까지 차례로 완료돼요",
+  "'막힘' 상태가 생겼어요. ⋯ 메뉴에서 바꿀 수 있어요",
+  "할 일 목록이 제목별로 묶이고, 그 안에서 진행 중이 위로 가요",
+  "설명 달기 기능은 없앴어요",
+  "기본 캐릭터에 체다가 돌아왔어요",
+  "메모 탭 스크롤바를 다른 곳과 똑같이 맞췄어요"
  ],
- "sha256": "76d6f47e652466b0e93be4d096b882479e629d08b2edfcc40caa122e584a0112",
- "size": 2583983,
- "signature": "XC9O0HFomDxhysee0UF0YRKHtHBQiy5Y8vVx45MiQ8qPEB123GvyA49Fs1sIyfTKWnXzEtXPeErGVcN6RHA2Cg=="
+ "sha256": "59aa9a3d77c6e8deb871cd83120bbb891c87fcb902510f5b1c6b4f3ac32a914a",
+ "size": 2832989,
+ "signature": "GK1+rsj6G4CvpSb7GopHrCDDwaAoJt378FMp4uB0nS12TeSV9cLy03rBHQZUyo1hVA1UT1TBAX6LM53EAQk7AQ=="
 }
