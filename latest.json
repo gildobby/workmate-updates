@@ -1,9 +1,15 @@
 {
- "version": "1.2.6",
+ "version": "1.2.7",
  "notes": [
-  "할 일 목록이 닥스의 제목 순서대로 묶이고, 끝낸 일은 맨 아래에 모여요"
+  "진행 중인 일이 맨 위로 와요. 하위가 하나뿐인 할 일은 그 하위와 같은 상태가 돼요",
+  "프로젝트 문서는 상태 칩이 붙은 줄만 할 일로 가져와요",
+  "날짜별로 적는 프로젝트 문서는 그 날짜에 보이고, 진행 중인 일은 오늘에도 보여요(날짜 표시)",
+  "팀 문서는 @내 이름이 태그된 일만 보여요. 위젯에서 적으면 @내 이름이 자동으로 붙어요",
+  "날짜별 문서에 적으면 오늘 날짜 아래로 들어가요. 마지막 할 일을 지우면 빈 제목도 지워져요",
+  "문서 칩은 문서가 2개 이상일 때만 보이고, 문서 이름이 잘리지 않아요",
+  "하위 할 일에도 상태가 보이고, 하위가 있는 할 일은 상태·개수 표시를 줄였어요"
  ],
- "sha256": "b7dd23b1f400c4e29cdde1c79707c8ce223066cfbedd3f00eeb6faafecb4a935",
- "size": 2833176,
- "signature": "K7Ko4ezWp0btpI0/QnPZo/7T1yBMW95V6T5XAOPpd1j+ziqX+vCx3MHclrULrwhe0PJeg3e6bCe13xhiB3L5Dg=="
+ "sha256": "7eb0ef2fbf4ff5e1e4597b1672ef90f5563f7578a7b97640ac7853f9b61cffd1",
+ "size": 2836732,
+ "signature": "PAc5xmPbQHUk+c1lLqedGVbgr2BYDG9eNXpJ/rUDKkKYw5MMqnYWX05Xk6nnyr2xeXzBvwmLaSwzBg+ER4DrBQ=="
 }
